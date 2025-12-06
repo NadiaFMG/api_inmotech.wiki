@@ -117,7 +117,7 @@ Otras herramientas:
 - Análisis de seguridad
 
 ### 3. Estrategia de Implantación
-### 4. CALIDAD DEL SOFTWARE
+### 4. CALIDAD DEL SOFTWARE (https://drive.google.com/file/d/FILE_ID/view?usp=sharing)
 - Plan de pruebas
 - Informe de testing
 - Plan de garantia de calidad
