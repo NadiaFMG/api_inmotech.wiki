@@ -125,17 +125,13 @@ Otras herramientas:
 - Proceso de Pruebas
 - Retrospectiva
 - Metricas de Calidad y Dashboard
-- Manejo de incidencias en Jira
-### 4. [Soporte post-implantacion](https://drive.google.com/drive/folders/1bTu-0KCbbkt18Hdnm2mJlkMO8-qCuIK2?usp=sharing)
+- Manejo de incidencias en Jira 
 
-- Plan de pruebas
-- Informe de testing
-- Plan de garantia de calidad
-- Proceso de Pruebas
-- Retrospectiva
-- Metricas de Calidad y Dashboard
-- Manejo de incidencias en Jira
+### 4.[Soporte post-implantacion](https://drive.google.com/drive/folders/1bTu-0KCbbkt18Hdnm2mJlkMO8-qCuIK2?usp=sharing)
+- Plan de capacitación y evaluación
+- Informe de Evaluación y Mantenimiento Post-Migración – Inmotech
+- Manual Rápido de Usuario : Inmotech (Versión Móvil/Web)
+
 ## 5.[Plan de capacitación y evaluación](https://drive.google.com/drive/folders/1bTu-0KCbbkt18Hdnm2mJlkMO8-qCuIK2?usp=sharing)
 
-## 6. Migración
-- [Plan Migración de datos](https://drive.google.com/drive/folders/13Zj5EhwUnh6FIsRWw9wWScEwFCG20Yfp?usp=sharing)
+## 6.[Plan Migración de datos](https://drive.google.com/drive/folders/13Zj5EhwUnh6FIsRWw9wWScEwFCG20Yfp?usp=sharing)
