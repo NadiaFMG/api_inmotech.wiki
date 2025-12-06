@@ -126,3 +126,16 @@ Otras herramientas:
 - Retrospectiva
 - Metricas de Calidad y Dashboard
 - Manejo de incidencias en Jira
+### 4. [Soporte post-implantacion](https://drive.google.com/drive/folders/1bTu-0KCbbkt18Hdnm2mJlkMO8-qCuIK2?usp=sharing)
+
+- Plan de pruebas
+- Informe de testing
+- Plan de garantia de calidad
+- Proceso de Pruebas
+- Retrospectiva
+- Metricas de Calidad y Dashboard
+- Manejo de incidencias en Jira
+## 5.[Plan de capacitación y evaluación](https://drive.google.com/drive/folders/1bTu-0KCbbkt18Hdnm2mJlkMO8-qCuIK2?usp=sharing)
+
+## 6. Migración
+- [Plan Migración de datos](https://drive.google.com/drive/folders/13Zj5EhwUnh6FIsRWw9wWScEwFCG20Yfp?usp=sharing)
