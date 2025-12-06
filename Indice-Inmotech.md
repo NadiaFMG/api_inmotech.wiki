@@ -132,6 +132,6 @@ Otras herramientas:
 - Informe de Evaluación y Mantenimiento Post-Migración – Inmotech
 - Manual Rápido de Usuario : Inmotech (Versión Móvil/Web)
 
-## 5.[Plan de capacitación y evaluación](https://drive.google.com/drive/folders/1bTu-0KCbbkt18Hdnm2mJlkMO8-qCuIK2?usp=sharing)
+### 5.[Plan de capacitación y evaluación](https://drive.google.com/drive/folders/1bTu-0KCbbkt18Hdnm2mJlkMO8-qCuIK2?usp=sharing)
 
-## 6.[Plan Migración de datos](https://drive.google.com/drive/folders/13Zj5EhwUnh6FIsRWw9wWScEwFCG20Yfp?usp=sharing)
+### 6.[Plan Migración de datos](https://drive.google.com/drive/folders/13Zj5EhwUnh6FIsRWw9wWScEwFCG20Yfp?usp=sharing)
