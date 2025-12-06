@@ -117,3 +117,11 @@ Otras herramientas:
 - Análisis de seguridad
 
 ### 3. Estrategia de Implantación
+### 4. CALIDAD DEL SOFTWARE
+- Plan de pruebas
+- Informe de testing
+- Plan de garantia de calidad
+- Proceso de Pruebas
+- Retrospectiva
+- Metricas de Calidad y Dashboard
+- Manejo de incidencias en Jira
