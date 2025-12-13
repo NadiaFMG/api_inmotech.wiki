@@ -1,54 +1,66 @@
 # Manuales del Sistema – InmoTech
 
-En el proyecto **InmoTech** se evidencian manuales de **instalación**, **técnico** y **de usuario**, los cuales documentan el uso, la operación y el soporte del sistema tanto en su versión **web** como **móvil**.
+En el proyecto **InmoTech** se evidencian manuales de **instalación**, **técnico** y **de usuario**, los cuales documentan el uso, operación y soporte del sistema tanto en su versión **web** como **móvil**.
 
-Esta página presenta un **resumen general** del Manual de Usuario, mientras que los documentos completos se encuentran disponibles mediante los enlaces correspondientes.
+A continuación se presenta un **resumen del Manual de Usuario**, junto con el enlace a la carpeta que contiene todos los manuales del proyecto.
+
+**Acceso a la carpeta de manuales:**  
+[Carpeta de documentación – Manuales InmoTech](https://drive.google.com/drive/folders/1xfOae6Uebo_nL5JbmM0F6kwsx-5W3a4Z?usp=drive_link)
 
 ---
 
 ## Resumen del Manual de Usuario
 
-El **Manual de Usuario de InmoTech** está diseñado para orientar de manera rápida y sencilla a los usuarios en el uso de las funciones principales del sistema, tanto para **compradores** como para **vendedores**, en las versiones **móvil** y **web**.
+El **Manual de Usuario de InmoTech** está diseñado para orientar de forma rápida y sencilla a los usuarios en el uso de las funciones principales del sistema, tanto para **compradores** como para **vendedores**, en las versiones **móvil** y **web**.
 
-### Funcionalidades Generales
+### Funciones principales
 
-- **Registro e inicio de sesión** de usuarios.
-- **Búsqueda de inmuebles** mediante filtros avanzados.
-- **Gestión de favoritos**, permitiendo guardar propiedades de interés.
+- **Registro e inicio de sesión**.
+- **Búsqueda de inmuebles** con filtros avanzados.
+- **Gestión de favoritos**.
 - **Comunicación directa (chat)** entre comprador y vendedor.
-- **Publicación de inmuebles**, incluyendo carga de información e imágenes.
+- **Publicación de inmuebles**, con carga de información y fotos.
 
 ---
 
 ## Uso por Tipo de Usuario
 
 ### Comprador
-- Búsqueda rápida de propiedades por ubicación y características.
-- Aplicación de filtros por tipo de inmueble, precio y atributos.
-- Guardado de inmuebles favoritos.
-- Contacto directo con vendedores mediante chat.
+
+- Buscar propiedades por ubicación y características.
+- Aplicar filtros (tipo de inmueble, rango de precio, número de habitaciones).
+- Guardar inmuebles favoritos.
+- Contactar al vendedor mediante chat.
 
 ### Vendedor
-- Acceso al módulo de publicación de inmuebles.
-- Registro detallado de información del inmueble.
-- Carga de imágenes asociadas a la propiedad.
-- Publicación y gestión de inmuebles desde la plataforma.
+
+- Acceder al módulo de publicación de inmuebles.
+- Registrar todos los detalles del inmueble.
+- Subir imágenes del inmueble.
+- Publicar la propiedad en la plataforma.
 
 ---
 
 ## Versiones del Sistema
 
-- **Versión móvil:** Uso optimizado para dispositivos móviles, con acceso a las funciones esenciales.
-- **Versión web:** Plataforma accesible desde navegadores, con funcionalidades completas de gestión y publicación.
+**Versión Móvil**
+
+- Interfaz optimizada para teléfonos y tablets.
+- Acceso a las funciones esenciales de búsqueda, favoritos y chat.
+
+**Versión Web**
+
+- Plataforma accesible desde navegadores.
+- Gestión completa de inmuebles, búsqueda y publicaciones.
 
 ---
 
 ## Documentación Relacionada
 
-- Manual de Instalación
-- Manual Técnico
-- Manual de Usuario (Web)
-- Manual de Usuario (Móvil)
+Los siguientes manuales están disponibles en la carpeta vinculada más arriba:
 
-*(Los documentos completos se encuentran enlazados en sus respectivas páginas de la Wiki).*
+- **Manual de Instalación**
+- **Manual Técnico**
+- **Manual de Usuario (Móvil)**
+- **Manual de Usuario (Web)**
 
