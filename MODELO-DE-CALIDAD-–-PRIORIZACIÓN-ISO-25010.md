@@ -6,9 +6,22 @@
 
 ---
 
-**modelo de calidad del software** adoptado para el proyecto **InmoTech**, basado en la norma **ISO/IEC 25010**, la cual establece un marco de referencia para evaluar la calidad de productos de software desde una perspectiva técnica y de uso.
+**Modelo de calidad del software** adoptado para el proyecto **InmoTech**, basado en la norma **ISO/IEC 25010**, la cual establece un marco de referencia para evaluar la calidad de productos de software desde una perspectiva técnica y de uso.
 
 Este modelo permite identificar, medir y asegurar que el sistema cumpla con los atributos de calidad esperados durante su ciclo de vida.
+
+## Relación con el Modelo de Calidad ISO/IEC 25010
+
+El proceso de pruebas de **InmoTech** se encuentra alineado con el **Modelo de Calidad ISO/IEC 25010**, asegurando que las principales características de calidad del software sean evaluadas de manera sistemática:
+
+- **Adecuación Funcional:** Validada mediante pruebas funcionales, de regresión y end-to-end.
+- **Usabilidad:** Evaluada a través de pruebas de usabilidad y compatibilidad en distintos dispositivos.
+- **Fiabilidad:** Verificada mediante pruebas continuas y validación de errores recurrentes.
+- **Eficiencia de Rendimiento:** Evaluada mediante pruebas de carga y rendimiento con Apache JMeter.
+- **Seguridad:** Validada mediante pruebas de autenticación, control de accesos y pruebas de API con Postman.
+
+Esta relación garantiza que los resultados del proceso de pruebas contribuyan directamente al cumplimiento de los criterios de calidad definidos en el modelo ISO/IEC 25010.
+
 
 ---
 # Modelo de Calidad – ISO/IEC 25010
