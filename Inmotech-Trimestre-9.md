@@ -1,4 +1,7 @@
 # OBJETIVO DEL PROYECTO
+# RFP – Casos de Uso, Requerimientos y Alcance  
+[Documento de consulta](https://docs.google.com/document/d/1NTJrdfilYIcBmXamRXRInYq5xuidmMOy89To92z0Qpw/edit?usp=sharing)
+
 
 ## Objetivo General
 
