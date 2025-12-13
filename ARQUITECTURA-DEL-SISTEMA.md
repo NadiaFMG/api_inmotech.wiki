@@ -32,4 +32,7 @@ Componente dedicado al almacenamiento y gestión de la información del sistema:
 - El **servidor web** realiza operaciones de lectura y escritura en la **base de datos**.
 - Los **servicios externos** se integran mediante **APIs**, según la funcionalidad requerida.
 
-Esta arquitectura permite una separación clara de responsabilidades, facilita la escalabilidad del sistema y soporta la integración con servicios externos.
+
+Esta arquitectura permite una separación clara de responsabilidades, facilita la escalabilidad del sistema y soporta la integración con servicios externos.  
+<img width="997" height="468" alt="image" src="https://github.com/user-attachments/assets/34d4604d-12ae-4e6d-acdc-331743dbf2bc" />
+
